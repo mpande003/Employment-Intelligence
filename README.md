@@ -22,14 +22,22 @@ A comprehensive Data Science, Exploratory Data Analysis (EDA), Bivariate/Multiva
 
 ---
 
-## 🚀 Deployment Files Pre-Configured
+## 📄 Master 22-Dataset Analysis Report & PDF Document
 
-All deployment configurations are ready for **Streamlit Cloud**, **Render**, and **GitHub**:
-- **Deployment Guide**: [`DEPLOYMENT_GUIDE.md`](file:///d:/Idea%20Lab%20Employment%20Intelligence/DEPLOYMENT_GUIDE.md)
-- **Requirements File**: [`requirements.txt`](file:///d:/Idea%20Lab%20Employment%20Intelligence/requirements.txt)
-- **Render Service Blueprint**: [`render.yaml`](file:///d:/Idea%20Lab%20Employment%20Intelligence/render.yaml)
-- **Procfile**: [`Procfile`](file:///d:/Idea%20Lab%20Employment%20Intelligence/Procfile)
-- **Streamlit Styling**: [`.streamlit/config.toml`](file:///d:/Idea%20Lab%20Employment%20Intelligence/.streamlit/config.toml)
+- **Master 22-Dataset Markdown Report (123 KB)**: [`COMPLETE_22_DATASETS_ANALYSIS_REPORT.md`](file:///d:/Idea%20Lab%20Employment%20Intelligence/COMPLETE_22_DATASETS_ANALYSIS_REPORT.md)
+- **Master 22-Dataset PDF Document (15.47 MB / 100+ Pages)**: [`COMPLETE_22_DATASETS_ANALYSIS_REPORT.pdf`](file:///d:/Idea%20Lab%20Employment%20Intelligence/COMPLETE_22_DATASETS_ANALYSIS_REPORT.pdf)
+
+---
+
+## 📁 Master Research Results & Visualizations Directory
+
+All master research findings, key reports, and 34 high-resolution visual figure files are bundled in:  
+👉 **[`Master_Research_Results_and_Visualizations/`](file:///d:/Idea%20Lab%20Employment%20Intelligence/Master_Research_Results_and_Visualizations)**
+- **Master Summary**: [`MASTER_RESULTS_SUMMARY.md`](file:///d:/Idea%20Lab%20Employment%20Intelligence/Master_Research_Results_and_Visualizations/MASTER_RESULTS_SUMMARY.md)
+- **Master Markdown Report**: [`COMPLETE_22_DATASETS_ANALYSIS_REPORT.md`](file:///d:/Idea%20Lab%20Employment%20Intelligence/Master_Research_Results_and_Visualizations/COMPLETE_22_DATASETS_ANALYSIS_REPORT.md)
+- **Master PDF Document**: [`COMPLETE_22_DATASETS_ANALYSIS_REPORT.pdf`](file:///d:/Idea%20Lab%20Employment%20Intelligence/Master_Research_Results_and_Visualizations/COMPLETE_22_DATASETS_ANALYSIS_REPORT.pdf)
+- **Reports Folder**: `Master_Research_Results_and_Visualizations/reports/`
+- **Visualizations Folder**: `Master_Research_Results_and_Visualizations/visualizations/`
 
 ---
 
@@ -45,6 +53,8 @@ streamlit run app.py
 
 ## Master Repository Documents
 
+- **Master Markdown Report**: [`COMPLETE_22_DATASETS_ANALYSIS_REPORT.md`](file:///d:/Idea%20Lab%20Employment%20Intelligence/COMPLETE_22_DATASETS_ANALYSIS_REPORT.md)
+- **Master PDF Document (15.47 MB)**: [`COMPLETE_22_DATASETS_ANALYSIS_REPORT.pdf`](file:///d:/Idea%20Lab%20Employment%20Intelligence/COMPLETE_22_DATASETS_ANALYSIS_REPORT.pdf)
 - **Deployment Guide**: [`DEPLOYMENT_GUIDE.md`](file:///d:/Idea%20Lab%20Employment%20Intelligence/DEPLOYMENT_GUIDE.md)
 - **Master Bundle Folder**: [`Master_Research_Results_and_Visualizations/`](file:///d:/Idea%20Lab%20Employment%20Intelligence/Master_Research_Results_and_Visualizations)
 - **Streamlit Web Application**: [`app.py`](file:///d:/Idea%20Lab%20Employment%20Intelligence/app.py)
